@@ -75,6 +75,52 @@ body {
     color: white;
     padding: 100px 20px;
     text-align: center;
+    position: relative;
+}
+
+.hero-background-logos {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.hero-background-logos .logo-bg {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.7;
+}
+
+.hero-background-logos .logo-bg img {
+    width: 80px;
+    height: auto;
+    opacity: 1;
+}
+
+.hero-background-logos .logo-bg:nth-child(1) {
+    top: 20%;
+    left: 5%;
+}
+
+.hero-background-logos .logo-bg:nth-child(2) {
+    top: 40%;
+    left: 5%;
+}
+
+.hero-background-logos .logo-bg:nth-child(3) {
+    top: 60%;
+    left: 5%;
+}
+
+.hero-background-logos .logo-bg:nth-child(4) {
+    top: 80%;
+    left: 5%;
 }
 
 .hero-content h1 {
