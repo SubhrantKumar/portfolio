@@ -260,9 +260,9 @@ body {
 
 .tech-stack-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    gap: 2rem;
-    max-width: 1000px;
+    grid-template-columns: repeat(9, minmax(0, 1fr));
+    gap: 1rem;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
@@ -308,6 +308,12 @@ body {
     color: var(--text-dark);
     font-size: 0.95rem;
     font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+    .tech-stack-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
 /* Projects Section */
@@ -362,19 +368,28 @@ body {
     margin: 0.5rem 0 1rem 0;
 }
 
-.experience-details {
+.experience-location {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin: -0.75rem 0 1rem 0;
+}
+
+.experience-details,
+.project-details {
     list-style: none;
     color: var(--text-light);
     line-height: 1.8;
 }
 
-.experience-details li {
+.experience-details li,
+.project-details li {
     padding: 0.4rem 0;
     position: relative;
     padding-left: 1.5rem;
 }
 
-.experience-details li:before {
+.experience-details li:before,
+.project-details li:before {
     content: "✓";
     position: absolute;
     left: 0;

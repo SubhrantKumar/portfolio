@@ -1,3 +1,26 @@
+const experienceStartDate = new Date(2022, 0, 24);
+const today = new Date();
+let experienceYears = today.getFullYear() - experienceStartDate.getFullYear();
+let experienceMonths = today.getMonth() - experienceStartDate.getMonth();
+
+if (today.getDate() < experienceStartDate.getDate()) {
+    experienceMonths--;
+}
+
+if (experienceMonths < 0) {
+    experienceYears--;
+    experienceMonths += 12;
+}
+
+const experienceDuration = [
+    experienceYears ? `${experienceYears} ${experienceYears === 1 ? 'year' : 'years'}` : '',
+    experienceMonths ? `${experienceMonths} ${experienceMonths === 1 ? 'month' : 'months'}` : ''
+].filter(Boolean).join(', ');
+
+document.querySelectorAll('.experience-duration').forEach(element => {
+    element.textContent = experienceDuration;
+});
+
 // Smooth scroll for navigation links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
